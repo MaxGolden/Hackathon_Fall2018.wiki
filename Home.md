@@ -4,4 +4,8 @@
 
 ### App Youtube link: 
 
-https://youtu.be/tvIx6T1Jt9k
+https://www.youtube.com/watch?v=K6G2NW9j84M&t=3s
+
+### all file
+
+https://github.com/veereshthotigar/Hackathon_home_AI/blob/master/README.md
